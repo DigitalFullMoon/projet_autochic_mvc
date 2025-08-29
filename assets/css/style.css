@@ -1,0 +1,97 @@
+/* Navbar */
+.navbar {
+    background-color: black;
+}
+
+/*span de la navbar*/
+.navbar-brand {
+    font-family: 'Smooch', cursive;
+    font-size: 28px;
+    color: white !important;
+}
+
+/* Logo dans la navbar */
+.logo-header {
+    max-width: 20vh;
+    max-height: 20vh;
+    height: auto;
+    width: auto;
+}
+
+/* Corps de page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+h1 {
+    font-size: 3em;
+    margin-top: 5%;
+}
+
+.introduction {
+    text-align: justify;
+    font-size: 1.2em;
+}
+
+/* Sous-titres */
+.subtitle {
+    font-family: 'Smooch', cursive;
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Titres de section */
+.section-title {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Liens constructeurs et retour */
+.highlight-link {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.highlight-link:hover {
+    text-decoration: underline;
+}
+
+/* Images */
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Galerie voitures et constructeurs */
+.cars,
+.constructeurs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+/* Appliquer uniquement aux images de voitures détail*/
+.voiture-img {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+
+}
+
+
+/* Description voiture */
+.voiture-description {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #333;
+}
+
+/* Footer */
+.footer {
+    background-color: black;
+    height: 50px
+}
